@@ -5,13 +5,15 @@
 We refute Shi, Yau and Zuo’s Conjecture 4.79 (Izvestiya: Mathematics 88, 2024, §4.6, p. 1217) over every finite field by realizing Draisma’s diagonal matrix pencil on a square-zero ideal. Over a field of order q the criterion holds through q ideal generators when dependence means that some generating tuple passes the colon test. At q+1 generators every failure contains this pencil up to changes of bases. Two value ideals then suffice.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25419793](https://doi.org/10.5281/zenodo.25419793)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25419792](https://doi.org/10.5281/zenodo.25419792)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [shi-yau-zuo-t-principal-4-79](https://mathesis-omega-research.apps.chrono-ai.fun/papers/shi-yau-zuo-t-principal-4-79?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). A sharp finite-field counterexample to the T-principality conjecture of Shi, Yau and Zuo. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/shi-yau-zuo-t-principal-4-79?version=2
+Haobo Ma, Wenlin Zhang (2026). A sharp finite-field counterexample to the T-principality conjecture of Shi, Yau and Zuo. Mathesis, version 2. https://doi.org/10.5281/zenodo.25419793
 
 ## Statement progress
 
