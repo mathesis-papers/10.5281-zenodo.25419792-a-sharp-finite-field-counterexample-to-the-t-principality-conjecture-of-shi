@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 76908,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "7ed8933a8a7af376e360694bed8397acdfb5bcbf7de90b7184f0cdd61804f623",
+      "sha256": "7ed8933a8a7af376e360694bed8397acdfb5bcbf7de90b7184f0cdd61804f623"
+    },
+    "source": {
+      "bytes": 6629,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "c00f3a753ca281461895eb4941332e159303a7b4bcd6b42a1e9414484d792b09",
+      "sha256": "c00f3a753ca281461895eb4941332e159303a7b4bcd6b42a1e9414484d792b09"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We refute Shi, Yau and Zuo’s Conjecture 4.79 (Izvestiya: Mathematics 88, 2024, §4.6, p. 1217) over every finite field by realizing Draisma’s diagonal matrix pencil on a square-zero ideal. Over a field of order q the criterion holds through q ideal generators when dependence means that some generating tuple passes the colon test. At q+1 generators every failure contains this pencil up to changes of bases. Two value ideals then suffice.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "8966ca5362ce5b03a16fa74689bb21c4de43cfd0",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S0/Certificates/Algebra/ShiYauZuoTPrincipalRefutation.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 76908,
+      "sha256": "7ed8933a8a7af376e360694bed8397acdfb5bcbf7de90b7184f0cdd61804f623",
+      "url": "/api/v1/collected-papers/shi-yau-zuo-t-principal-4-79/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-19T14:29:48.436565286Z",
+    "record": "shi-yau-zuo-t-principal-4-79",
+    "repository_name": "10.5281-zenodo.25419792-a-sharp-finite-field-counterexample-to-the-t-principality-conjecture-of-shi",
+    "source": {
+      "bytes": 6629,
+      "sha256": "c00f3a753ca281461895eb4941332e159303a7b4bcd6b42a1e9414484d792b09",
+      "url": "/api/v1/collected-papers/shi-yau-zuo-t-principal-4-79/files/source?version=2"
+    },
+    "title": "A sharp finite-field counterexample to the T-principality conjecture of Shi, Yau and Zuo",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-19T14:29:48.436565286Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "shi-yau-zuo-t-principal-4-79"
+  }
+}
